@@ -200,6 +200,7 @@ API may change between minor versions.
   deprecation about implicit test-framework loading (#13).
 
 ### Fixed
+- `regulus doctor` reports a project file that is not valid UTF-8 as a failed check and exits 1, instead of printing a stack trace (#403).
 
 - `regulus-server` answers `400 bad_request` for a kill-switch scope other than `global`, `app:<name>`, `tenant:<name>` or `agent:<name>`, instead of storing and auditing a switch such as `Global` or `tenant-acme` that never stops a call (#394).
 - Python adapter: the Pydantic AI capability now sends the `agent` phase check and records `agent.start` in `before_run`, matching the ADK plugin.
